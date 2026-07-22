@@ -1,0 +1,15 @@
+^inphr\.Rproj$
+^\.Rproj\.user$
+^LICENSE\.md$
+^data-raw$
+^README\.Rmd$
+^CODE_OF_CONDUCT\.md$
+^codecov\.yml$
+^\.github$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^[.]?air[.]toml$
+^\.vscode$
+^cran-comments\.md$
+^CRAN-SUBMISSION$
