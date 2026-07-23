@@ -1,9 +1,26 @@
+#' Specify groupings of homology data for later permutation testing
+#' 
+#' @description
+#' `specify_ph()` specifies a two-sample persistence homology dataset by combining two groups 
+#' of persistence objects into a single object for downstream inference.
+#' 
+#' 
+#' @param x an object of class `persistence_set` or a `list` consisting only of elements that
+#' inherit from `persistence`
+#' @param y an object of class `persistence_set` or a `list` consisting only of elements that
+#' inherit from `persistence`
+#' 
+#' @return A three-level `list` that includes the data, groupings, and sample sizes. 
+#' The data level of the `list` includes persistence pairs and metadata of each observation.  
+
+
+
 ph_specify <- function(x, y) {
   
   check_persistence_set <- function(obj, arg) {
     
     ok <-
-      inherits(obj, "persistence_set") ||
+      inherits(obj, "persistence_set") ||   
       (
         is.list(obj) &&
           length(obj) > 0 &&
@@ -34,4 +51,4 @@ ph_specify <- function(x, y) {
     class = "inphr_specified"
   )
 }
-spec <- ph_specify(trefoils1[1:5], trefoils2[1:5])
+
