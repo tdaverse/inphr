@@ -48,7 +48,7 @@ ph_specify <- function(x, y) {
       )),
       sample_sizes = c(length(x), length(y))
     ),
-    class = "inphr_specified"
+    class = c("inphr, infer")
   )
 }
 
